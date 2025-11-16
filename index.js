@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: 0BSD
 const providers = [
-				   "https://freedns.controld.com/x-oisd",
+				   "https://freedns.controld.com/p2",
 				   "https://sky.rethinkdns.com/1:IAAgAA==",
 				   "https://blitz.ahadns.com/1:1"]
 const doh = providers[Math.random() * providers.length | 0] 
